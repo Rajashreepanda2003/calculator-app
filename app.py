@@ -1,4 +1,4 @@
-from calc_func import do_addition,do_subtraction
+from calc_func import do_addition,do_subtraction,do_multiplication
 def main():
     print("Welcome to the Calculator App")
 
@@ -6,9 +6,9 @@ def main():
     select the function from given option
     1.add
     2.subtract
-    
+    3.multiply
     """
-    input_choice=input("please enter your choice(1 or 2):")
+    input_choice=input("please enter your choice(1, 2,3):")
     
     a = float(input("Enter first number: "))
     b = float(input("Enter second number: "))
@@ -16,6 +16,8 @@ def main():
         result= do_addition(a,b)
     elif input_choice == '2':
         result= do_subtraction(a,b)
+    elif input_choice == '3':
+        result= do_multiplication(a,b)
     else:
         print("Invalid choice")
         return
