@@ -1,4 +1,5 @@
-from calc_func import do_addition,do_subtraction,do_multiplication
+from calc_func import do_addition,do_subtraction
+from multiply import do_multiplication
 from area import area_of_rectangle
 
 
