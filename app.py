@@ -4,13 +4,14 @@ from multiply import do_multiplication
 def main():
     print("Welcome to the Calculator App")
 
-    """
+"""
     select the function from given option
     1.add
     2.subtract
     3.multiply
     4.divide
     """
+def main():
     input_choice=input("please enter your choice(1, 2,3,4):")
     
     a = float(input("Enter first number: "))
